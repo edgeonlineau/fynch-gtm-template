@@ -1,5 +1,5 @@
 homepage: "https://github.com/edgeonlineau/fynch"
 documentation: "https://github.com/edgeonlineau/fynch-gtm-template#readme"
 versions:
-  - sha: 6e6b04599654cd99a5b6e0ff3011563fe59f2443
+  - sha: ead8469bd69d1aa562dd88a46426bc4948b6983e
     changeNotes: Initial release. Loads Fynch and pushes form, click, scroll, chat and booking events to the dataLayer under fynch.<action> event names.
