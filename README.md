@@ -19,7 +19,7 @@ loads.
 
 1. Add the tag: **Tags → New →** choose **Fynch Event Tracking**.
 2. **Version:** leave on _Use the version bundled with this template_ (recommended),
-   or choose **Pin a specific version** and enter an exact npm release (e.g. `0.3.0`).
+   or choose **Pin a specific version** and enter an exact npm release (e.g. `0.4.0`).
 3. **CDN:** jsDelivr (default) or unpkg.
 4. **Triggering:** fire once per page on **Initialization - All Pages**.
 
