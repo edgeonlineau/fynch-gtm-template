@@ -1,5 +1,7 @@
 homepage: "https://github.com/edgeonlineau/fynch"
 documentation: "https://github.com/edgeonlineau/fynch-gtm-template#readme"
 versions:
+  - sha: 5462290c9b3356ded7b14cebf9fa8a636dedbfb5
+    changeNotes: Default to Fynch 0.4.0, which adds the fynch('track', ...) API and Monday WorkForms and Microsoft Dynamics 365 form tracking.
   - sha: ead8469bd69d1aa562dd88a46426bc4948b6983e
     changeNotes: Initial release. Loads Fynch and pushes form, click, scroll, chat and booking events to the dataLayer under fynch.<action> event names.
